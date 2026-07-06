@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+httpx
+prometheus-fastapi-instrumentator
+qdrant-client
+redis
+requests
+python-dotenv
